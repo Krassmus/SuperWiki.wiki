@@ -34,4 +34,3 @@ Diese Markierung schreibt man irgendwo, üblicherweise aber an den Anfang des Wi
 | fontcolor | Schriftfarbe. Bei einem dunklen Hintergrund sollte man wohl besser eine helle Schriftfarbe wählen, damit die Schrift lesbar bleibt. |
 
 
-| Content Cell  | Content Cell  |
