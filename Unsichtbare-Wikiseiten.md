@@ -6,4 +6,4 @@ Die initiale Kernaufgabe des SuperWikis ist es, ein elaboriertes Rechtemanagemen
 
 Man kann es sich vorstellen, was das bedeuten mag. Stellt der Dozent/die Dozentin ein, dass "Nur Dozenten" die Seite schreiben dürfen und "Tutoren & Dozenten" die Seite lesen können, dann ist die Seite unsichtbar für normale Teilnehmer (Autoren und Nutzer der Veranstaltung), die Tutoren dürfen lesen und die Dozenten sind die einzigen, die sie bearbeiten können.
 
-Der Clou ist, dass die Wikilinks, die von einer Seite auf die andere verweisen, verschwinden, wenn man die Seite nicht sehen kann. Und sie tauchen auch wieder auf, wenn die Seite plötzlich doch wieder sichtbar ist. Dadurch muss der Dozent nur die einzelne Seite sichtbar schalten und alle Links sind plötzlich aktiv.
+**Der Clou** ist, dass die Wikilinks, die von einer Seite auf die andere verweisen, verschwinden, wenn man die Seite nicht sehen kann. Und sie tauchen auch wieder auf, wenn die Seite plötzlich doch wieder sichtbar ist. Dadurch muss der Dozent nur die einzelne Seite sichtbar schalten und alle Links sind plötzlich aktiv.
