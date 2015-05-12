@@ -5,6 +5,8 @@ Im Grunde eine komplett eigenständige Idee ist es, in Stud.IP ein Tool zu haben
 * Man ist betriebssystemunabhängig. Keynote funktioniert nur auf dem Mac, Powerpoint nicht auf Linux. Stud.IP und SuperWiki nutzen Webtechnologien und funktionieren auf allen internetfähigen Geräten und Betriebssystemen. Das Präsentationstool des SuperWikis nutzt reine HTML5-Webtechnologien.
 * Verschiedene Medien einbinden: man kann in einem Stud.IP-Wiki natürlich Bilder einbinden, aber das kann man auch in Powerpoint oder Keynote. Was man aber nur in Stud.IP machen kann, ist das Einbinden von: animierte GIFs, Code mit Syntax-Highlighting, LaTeX-Formeln, YouTube-Videos (über zusätzliches Plugin), fremde Webseiten über iFrames (ebenfalls über zusätzliches Plugin) und so weiter. Sonst musste man zum Abspielen eines Videos das Programm wechseln - mit SuperWiki geht alles direkt in der Präsentation selbst.
 
+Vor allem letzterer Punkt sollte ein ziemliches Killerfeature sein. Ich selbst bin Mathematiker und weiß, dass Mathematiker wegen ihrer komplexen Formeln praktisch gar kein PowerPoint oder Keynote benutzen können. Stattdessen nutzen sie Beamer-TeX, was ein Zusatzpaket zu LaTeX ist. Am Ende bekommen sie dabei eine simple PDF. Da ist es klar, dass diese PDF natürlich keine weichen Übergänge von Folie zu Folie unterstützt und erst recht keine Einbindung von YouTube-Videos.
+
 ## Was man dafür machen muss
 
 Grundsätzlich ist jede Wikiseite präsentationsfähig. Man muss nur in der Sidebar auf die "Vollbild"-Ansicht klicken. Dann vergrößert sich die Seite auf den kompletten Bildschirm ohne Ränder, die Schrift wird größer, sodass man sie auf einem Beamer besser lesen kann. Bei langen Wikiseiten muss man nur herunterscrollen, um alles lesen zu können.
@@ -21,16 +23,31 @@ Man kann die Präsentation als solches auch verbessern, indem man ein besonderes
 
     {{presentation background=https://..../studip/send_file.php top=200 font=Verdana}}
 
-Diese Markierung schreibt man irgendwo, üblicherweise aber an den Anfang des Wikitextes. Sie kann und sollte mehrere Parameter haben.
+Diese Markierung schreibt man irgendwo, üblicherweise aber an den Anfang des Wikitextes. Sie kann und sollte mehrere Parameter haben. Solche Parameter werden mit einem einfachen Leerzeichen voneinander getrennt und bestehen immer aus einem Parameternamen, einem Gleichheitszeichen und dem Wert des Parameters.
 
 | Parameter | Auswirkung |
 | ------------- | ------------- |
-| background  | Eine URL zu einem Bild, das als Hintergrund für die ganze Präsentation dient. Üblicherweise lädt man dieses Bild erst in der Stud.IP-Veranstaltung hoch und kopiert dann die URL, um sie hier einzufügen. Googlet mal im Internet nach "PowerPoint background" und ihr werdet eine Reihe von interessanten Vorlagen finden. |
-| top | Abstand des Textes von oben in Pixeln. Besonders nützlich, wenn man ein Hintergrundbild definiert hat, in dem oben ein Schriftzug a´la "Institut für Numerische Mathematik Göttingen" steht. Da will man ja nicht, dass der Präsentationstext drüber ragt |
-| bottom | Abstand des Textes von unten in Pixeln. |
-| left | Abstand des Textes von links in Pixeln. |
-| right | Abstand des Textes von rechts in Pixeln. |
-| font | Name einer besonderen Schriftart. Diese gilt natürlich nur während der Präsentation und nicht für das Wiki an sich. Und sie sollte auch auf dem Präsentationsrechner installiert sein, ansonsten kann sie nicht angezeigt werden. |
-| fontcolor | Schriftfarbe. Bei einem dunklen Hintergrund sollte man wohl besser eine helle Schriftfarbe wählen, damit die Schrift lesbar bleibt. |
+| ´background´  | Eine URL zu einem Bild, das als Hintergrund für die ganze Präsentation dient. Üblicherweise lädt man dieses Bild erst in der Stud.IP-Veranstaltung hoch und kopiert dann die URL, um sie hier einzufügen. Googlet mal im Internet nach "PowerPoint background" und ihr werdet eine Reihe von interessanten Vorlagen finden. |
+| ´top´ | Abstand des Textes von oben in Pixeln. Besonders nützlich, wenn man ein Hintergrundbild definiert hat, in dem oben ein Schriftzug a´la "Institut für Numerische Mathematik Göttingen" steht. Da will man ja nicht, dass der Präsentationstext drüber ragt |
+| ´bottom´ | Abstand des Textes von unten in Pixeln. |
+| ´left´ | Abstand des Textes von links in Pixeln. |
+| ´right´ | Abstand des Textes von rechts in Pixeln. |
+| ´font´ | Name einer besonderen Schriftart. Diese gilt natürlich nur während der Präsentation und nicht für das Wiki an sich. Und sie sollte auch auf dem Präsentationsrechner installiert sein, ansonsten kann sie nicht angezeigt werden. |
+| ´fontcolor´ | Schriftfarbe. Bei einem dunklen Hintergrund sollte man wohl besser eine helle Schriftfarbe wählen, damit die Schrift lesbar bleibt. |
 
+Mit diesen Parametern kann man jede Präsentation so aussehen lassen, als hätte sie gar nichts mehr mit Stud.IP zu tun. Und doch ist sie wohl dokumentiert und jederorts leicht zugänglich.
+
+## Folienübergänge
+
+Standardmäßig werden neue Folien weich eingeblendet. Man muss sich also um gar nichts kümmern und die Folienübergänge sind animiert. Wer sich aber trotzdem kümmern möchte und mehr Auswahl haben will bei den Übergängen, kann schreiben
+
+    {{newpage transition=slide}}
+
+Hier wurde wie bei ´{{presentation ...}}´ ein Parameter hinzugefügt, der transition heißt und folgende Werte haben kann:
+
+| Transition | Effekt |
+|------------|--------|
+| ´fade´ | Weicher Übergang mit Ausblenden und Einblenden der Folien. |
+| ´slide´ | Aktuelle Folie bewegt sich nach links aus dem Bild und die neue Folie kommt von rechts rein in das Bild. |
+| ´instant´ | Kein Übergang, die alte Folie verschwindet einfach sofort und die neue taucht sofort auf. Manchmal auch ganz hübsch. |
 
