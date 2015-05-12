@@ -1,0 +1,7 @@
+Als Dozent einer Veranstaltung kann man das SuperWiki super für Gruppenaufgaben nutzen. Denkbar wäre zum Beispiel, dass es mehrere Gruppen gibt, die jede gemeinsam eine Textzusammenfassung schreiben soll. Das kann gerne auch als Hausaufgabe passieren. Da das SuperWiki auch gleichzeitiges Arbeiten an einer Seite ermöglicht, können die Mitglieder der Gruppe sich verabreden und online zusammen arbeiten.
+
+Dazu müssen die Teilnehmer der Veranstaltung allerdings erst einmal zu Gruppen zusammengefasst werden. Das geschieht nicht im SuperWiki, sondern auf dem Reiter "Teilnehmer" der Veranstaltung und in der Unterseite "Gruppen verwalten". Dort einfach die Gruppen erstellen und die Mitglieder zuweisen. Das ist der Teil, der vielleicht nicht so super funktioniert. Ich persönlich finde diese Gruppenverwaltung etwas sperrig, aber ich glaube an Dich. Das schaffst Du schon!
+
+Als nächstes geht der Dozent in das SuperWiki und erstellt mehrere Seiten - für jede Gruppe eine. Auf diesen Seiten geht der Dozent auf die Sidebar auf den Punkt "Seiten-Einstellungen". Hier stellt man ein, dass die jeweilige Gruppe die Seite lesen und auch schreiben darf. Natürlich kann dann der Dozent immer noch die Seite ebenfalls sehen und bearbeiten. Nur Mitglieder anderer Gruppen können das nicht.
+
+Jetzt muss der Dozent / die Dozentin nur noch die Aufgaben in der Vorlesung verteilen und den Leuten sagen, dass sie die Aufgaben im SuperWiki bearbeiten sollen.
