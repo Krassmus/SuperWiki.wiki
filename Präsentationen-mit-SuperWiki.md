@@ -27,13 +27,13 @@ Diese Markierung schreibt man irgendwo, üblicherweise aber an den Anfang des Wi
 
 | Parameter | Auswirkung |
 | ------------- | ------------- |
-| ´background´  | Eine URL zu einem Bild, das als Hintergrund für die ganze Präsentation dient. Üblicherweise lädt man dieses Bild erst in der Stud.IP-Veranstaltung hoch und kopiert dann die URL, um sie hier einzufügen. Googlet mal im Internet nach "PowerPoint background" und ihr werdet eine Reihe von interessanten Vorlagen finden. |
-| ´top´ | Abstand des Textes von oben in Pixeln. Besonders nützlich, wenn man ein Hintergrundbild definiert hat, in dem oben ein Schriftzug a´la "Institut für Numerische Mathematik Göttingen" steht. Da will man ja nicht, dass der Präsentationstext drüber ragt |
-| ´bottom´ | Abstand des Textes von unten in Pixeln. |
-| ´left´ | Abstand des Textes von links in Pixeln. |
-| ´right´ | Abstand des Textes von rechts in Pixeln. |
-| ´font´ | Name einer besonderen Schriftart. Diese gilt natürlich nur während der Präsentation und nicht für das Wiki an sich. Und sie sollte auch auf dem Präsentationsrechner installiert sein, ansonsten kann sie nicht angezeigt werden. |
-| ´fontcolor´ | Schriftfarbe. Bei einem dunklen Hintergrund sollte man wohl besser eine helle Schriftfarbe wählen, damit die Schrift lesbar bleibt. |
+| `background`  | Eine URL zu einem Bild, das als Hintergrund für die ganze Präsentation dient. Üblicherweise lädt man dieses Bild erst in der Stud.IP-Veranstaltung hoch und kopiert dann die URL, um sie hier einzufügen. Googlet mal im Internet nach "PowerPoint background" und ihr werdet eine Reihe von interessanten Vorlagen finden. |
+| `top` | Abstand des Textes von oben in Pixeln. Besonders nützlich, wenn man ein Hintergrundbild definiert hat, in dem oben ein Schriftzug a´la "Institut für Numerische Mathematik Göttingen" steht. Da will man ja nicht, dass der Präsentationstext drüber ragt |
+| `bottom` | Abstand des Textes von unten in Pixeln. |
+| `left` | Abstand des Textes von links in Pixeln. |
+| `right` | Abstand des Textes von rechts in Pixeln. |
+| `font` | Name einer besonderen Schriftart. Diese gilt natürlich nur während der Präsentation und nicht für das Wiki an sich. Und sie sollte auch auf dem Präsentationsrechner installiert sein, ansonsten kann sie nicht angezeigt werden. |
+| `fontcolor` | Schriftfarbe. Bei einem dunklen Hintergrund sollte man wohl besser eine helle Schriftfarbe wählen, damit die Schrift lesbar bleibt. |
 
 Mit diesen Parametern kann man jede Präsentation so aussehen lassen, als hätte sie gar nichts mehr mit Stud.IP zu tun. Und doch ist sie wohl dokumentiert und jederorts leicht zugänglich.
 
@@ -47,7 +47,7 @@ Hier wurde wie bei ´{{presentation ...}}´ ein Parameter hinzugefügt, der tran
 
 | Transition | Effekt |
 |------------|--------|
-| ´fade´ | Weicher Übergang mit Ausblenden und Einblenden der Folien. |
-| ´slide´ | Aktuelle Folie bewegt sich nach links aus dem Bild und die neue Folie kommt von rechts rein in das Bild. |
-| ´instant´ | Kein Übergang, die alte Folie verschwindet einfach sofort und die neue taucht sofort auf. Manchmal auch ganz hübsch. |
+| `fade` | Weicher Übergang mit Ausblenden und Einblenden der Folien. |
+| `slide` | Aktuelle Folie bewegt sich nach links aus dem Bild und die neue Folie kommt von rechts rein in das Bild. |
+| `instant` | Kein Übergang, die alte Folie verschwindet einfach sofort und die neue taucht sofort auf. Manchmal auch ganz hübsch. |
 
