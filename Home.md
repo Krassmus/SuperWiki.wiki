@@ -5,6 +5,7 @@ Ich habe das SuperWiki gebaut in dem Wunsch, das beste Wiki zu machen ... für m
 ## Kapitel
 
 1. [Wikilinks und Navigation](https://github.com/Krassmus/SuperWiki/wiki/Wikilinks-und-Navigation)
-2. [SuperWiki für Gruppenaufgaben]()
-3. [Superwiki für Lernorganisation]()
-4. [Präsentationen mit SuperWiki](https://github.com/Krassmus/SuperWiki/wiki/Pr%C3%A4sentationen-mit-SuperWiki)
+2. [Unsichtbare Wikiseiten](https://github.com/Krassmus/SuperWiki/wiki/Unsichtbare-Wikiseiten)
+3. SuperWiki für Gruppenaufgaben
+4. Superwiki für Lernorganisation
+5. [Präsentationen mit SuperWiki](https://github.com/Krassmus/SuperWiki/wiki/Pr%C3%A4sentationen-mit-SuperWiki)
