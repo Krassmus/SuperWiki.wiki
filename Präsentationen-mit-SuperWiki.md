@@ -23,6 +23,8 @@ Man kann die Präsentation als solches auch verbessern, indem man ein besonderes
 
 Diese Markierung schreibt man irgendwo, üblicherweise aber an den Anfang des Wikitextes. Sie kann und sollte mehrere Parameter haben.
 
+| Parameter | Auswirkung |
+| ------------- | ------------- |
 | background  | Eine URL zu einem Bild, das als Hintergrund für die ganze Präsentation dient. Üblicherweise lädt man dieses Bild erst in der Stud.IP-Veranstaltung hoch und kopiert dann die URL, um sie hier einzufügen. Googlet mal im Internet nach "PowerPoint background" und ihr werdet eine Reihe von interessanten Vorlagen finden. |
 | top | Abstand des Textes von oben in Pixeln. Besonders nützlich, wenn man ein Hintergrundbild definiert hat, in dem oben ein Schriftzug a´la "Institut für Numerische Mathematik Göttingen" steht. Da will man ja nicht, dass der Präsentationstext drüber ragt |
 | bottom | Abstand des Textes von unten in Pixeln. |
