@@ -32,7 +32,7 @@ Diese Markierung schreibt man irgendwo, üblicherweise aber an den Anfang des Wi
 | `bottom` | Abstand des Textes von unten in Prozent (CSS Einheit `vh`) der Bildschirmgröße. |
 | `left` | Abstand des Textes von links in Prozent (CSS Einheit `vw`) der Bildschirmgröße. |
 | `right` | Abstand des Textes von rechts in Prozent (CSS Einheit `vw`) der Bildschirmgröße. |
-| `font` | Name einer besonderen Schriftart. Diese gilt natürlich nur während der Präsentation und nicht für das Wiki an sich. Und sie sollte auch auf dem Präsentationsrechner installiert sein, ansonsten kann sie nicht angezeigt werden. |
+| `font` | Name einer besonderen Schriftart. Diese gilt natürlich nur während der Präsentation und nicht für das Wiki an sich. Und sie sollte auch auf dem Präsentationsrechner installiert sein, ansonsten kann sie nicht angezeigt werden. Falls der Name der Schriftart Leerzeichen beinhaltet, muss man hier stattdessen Unterstriche schreiben. Also aus "Bank Gothic" würde "Bank_Gothic" werden. Schriftarten mit echten Unterstrichen im Namen können leider nicht eingebunden werden, aber ich habe auch kaum derartige Schriftarten gefunden. Man könnte diese Problemschriften natürlich noch umbenennen. |
 | `fontcolor` | Schriftfarbe. Bei einem dunklen Hintergrund sollte man wohl besser eine helle Schriftfarbe wählen, damit die Schrift lesbar bleibt. |
 
 Mit diesen Parametern kann man jede Präsentation so aussehen lassen, als hätte sie gar nichts mehr mit Stud.IP zu tun. Und doch ist sie wohl dokumentiert und jederorts leicht zugänglich.
