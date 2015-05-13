@@ -28,10 +28,10 @@ Diese Markierung schreibt man irgendwo, üblicherweise aber an den Anfang des Wi
 | Parameter | Auswirkung |
 | ------------- | ------------- |
 | `background`  | Eine URL zu einem Bild, das als Hintergrund für die ganze Präsentation dient. Üblicherweise lädt man dieses Bild erst in der Stud.IP-Veranstaltung hoch und kopiert dann die URL, um sie hier einzufügen. Googlet mal im Internet nach "PowerPoint background" und ihr werdet eine Reihe von interessanten Vorlagen finden. |
-| `top` | Abstand des Textes von oben in Pixeln. Besonders nützlich, wenn man ein Hintergrundbild definiert hat, in dem oben ein Schriftzug a´la "Institut für Numerische Mathematik Göttingen" steht. Da will man ja nicht, dass der Präsentationstext drüber ragt |
-| `bottom` | Abstand des Textes von unten in Pixeln. |
-| `left` | Abstand des Textes von links in Pixeln. |
-| `right` | Abstand des Textes von rechts in Pixeln. |
+| `top` | Abstand des Textes von oben in Prozent (CSS Einheit `vh`) der Bildschirmgröße. Besonders nützlich, wenn man ein Hintergrundbild definiert hat, in dem oben ein Schriftzug a´la "Institut für Numerische Mathematik Göttingen" steht. Da will man ja nicht, dass der Präsentationstext drüber ragt. Die Angabe ist in Prozent zu machen, weil Beamer oft eine unterschiedliche Auflösung haben als die Arbeitsrechner. Durch die Prozentangabe wird sichergestellt, dass die Präsentation auf allen Rechnern etwa gleich aussieht. |
+| `bottom` | Abstand des Textes von unten in Prozent (CSS Einheit `vh`) der Bildschirmgröße. |
+| `left` | Abstand des Textes von links in Prozent (CSS Einheit `vw`) der Bildschirmgröße. |
+| `right` | Abstand des Textes von rechts in Prozent (CSS Einheit `vw`) der Bildschirmgröße. |
 | `font` | Name einer besonderen Schriftart. Diese gilt natürlich nur während der Präsentation und nicht für das Wiki an sich. Und sie sollte auch auf dem Präsentationsrechner installiert sein, ansonsten kann sie nicht angezeigt werden. |
 | `fontcolor` | Schriftfarbe. Bei einem dunklen Hintergrund sollte man wohl besser eine helle Schriftfarbe wählen, damit die Schrift lesbar bleibt. |
 
