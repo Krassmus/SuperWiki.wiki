@@ -43,11 +43,26 @@ Standardmäßig werden neue Folien weich eingeblendet. Man muss sich also um gar
 
     {{newpage transition=slide}}
 
-Hier wurde wie bei ´{{presentation ...}}´ ein Parameter hinzugefügt, der transition heißt und folgende Werte haben kann:
+Hier wurde wie bei ´{{presentation ...}}´ ein __optionaler__ Parameter hinzugefügt, der transition heißt und folgende Werte haben kann:
 
 | Transition | Effekt |
 |------------|--------|
-| `fade` | Weicher Übergang mit Ausblenden und Einblenden der Folien. |
+| `fade` | Weicher Übergang mit Ausblenden und Einblenden der Folien. Dies ist auch der Standard, wenn kein Paramater angegeben wurde. |
 | `slide` | Aktuelle Folie bewegt sich nach links aus dem Bild und die neue Folie kommt von rechts rein in das Bild. |
 | `instant` | Kein Übergang, die alte Folie verschwindet einfach sofort und die neue taucht sofort auf. Manchmal auch ganz hübsch. |
 
+## Stopp-Punkte
+
+Manchmal möchte man, dass auf einer Folie ein Bild oder ein Text erst nacheinander angezeigt werden und nicht alles gleich auf einmal. Auch das geht mit SuperWiki. Und zwar so:
+
+    {{stoppoint transition=slide}}
+
+Auch hier haben wir wieder die __optionale__ Möglichkeit, einen Parameter `transition` anzugeben, der folgende Effekte haben kann:
+
+| Transition | Effekt |
+|------------|--------|
+| `fade` | Weicher Übergang mit Ausblenden und Einblenden der Folien. Dies ist auch der Standard, wenn kein Paramater angegeben wurde. |
+| `slide` | Aktuelle Folie bewegt sich nach links aus dem Bild und die neue Folie kommt von rechts rein in das Bild. |
+| `instant` | Kein Übergang, die alte Folie verschwindet einfach sofort und die neue taucht sofort auf. Manchmal auch ganz hübsch. |
+
+Wird der Stopp-Punkt direkt vor einer Liste geschrieben, so geht SuperWiki automatisch davon aus, dass jeder Auflistungspunkt einzeln ins Bild springen soll. Hier müssen Sie also nur einen Stopp-Punkt definieren und nicht für jeden Auflistungspunkt einen.
