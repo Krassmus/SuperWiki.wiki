@@ -47,7 +47,7 @@ Hier wurde wie bei ´{{presentation ...}}´ ein __optionaler__ Parameter hinzuge
 
 | Transition | Effekt |
 |------------|--------|
-| `fade` | Weicher Übergang mit Ausblenden und Einblenden der Folien. Dies ist auch der Standard, wenn kein Paramater angegeben wurde. |
+| `fade` | Weicher Übergang mit Ausblenden und Einblenden der Folien. Dies ist auch der Standard, wenn kein Parameter angegeben wurde. |
 | `slide` | Aktuelle Folie bewegt sich nach links aus dem Bild und die neue Folie kommt von rechts rein in das Bild. |
 | `instant` | Kein Übergang, die alte Folie verschwindet einfach sofort und die neue taucht sofort auf. Manchmal auch ganz hübsch. |
 
@@ -61,8 +61,10 @@ Auch hier haben wir wieder die __optionale__ Möglichkeit, einen Parameter `tran
 
 | Transition | Effekt |
 |------------|--------|
-| `fade` | Weicher Übergang mit Ausblenden und Einblenden der Folien. Dies ist auch der Standard, wenn kein Paramater angegeben wurde. |
-| `slide` | Aktuelle Folie bewegt sich nach links aus dem Bild und die neue Folie kommt von rechts rein in das Bild. |
-| `instant` | Kein Übergang, die alte Folie verschwindet einfach sofort und die neue taucht sofort auf. Manchmal auch ganz hübsch. |
+| `fade` | Weicher Übergang mit Ausblenden und Einblenden des Objektes. Dies ist auch der Standard, wenn kein Parameter angegeben wurde. |
+| `slide` | Objekt bewegt sich nach links aus dem Bild und die neue Folie kommt von rechts rein in das Bild. |
+| `bounce` | Das Objekt hüpft etwas auf und ab, aber nicht zuviel. |
+| `puff` | Nein, das wird englisch ausgesprochen. So heißt der Effekt, wenn das Objekt erst groß und transparent ist und dann sichtbar wird und die richtige Größe annimmt. |
+| `instant` | Kein Übergang, das neue Objekt taucht sofort auf. |
 
 Wird der Stopp-Punkt direkt vor einer Liste geschrieben, so geht SuperWiki automatisch davon aus, dass jeder Auflistungspunkt einzeln ins Bild springen soll. Hier müssen Sie also nur einen Stopp-Punkt definieren und nicht für jeden Auflistungspunkt einen.
