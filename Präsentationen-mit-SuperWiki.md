@@ -66,5 +66,6 @@ Auch hier haben wir wieder die __optionale__ Möglichkeit, einen Parameter `tran
 | `bounce` | Das Objekt hüpft etwas auf und ab, aber nicht zuviel. |
 | `puff` | Nein, das wird englisch ausgesprochen. So heißt der Effekt, wenn das Objekt erst groß und transparent ist und dann sichtbar wird und die richtige Größe annimmt. |
 | `instant` | Kein Übergang, das neue Objekt taucht sofort auf. |
+| `bullets` | Falls nach dem Stopp-Punkt eine Auflistung folgt, so werden die Auflistungspunkte statt mit einem Punkt vor dem Eintrag mit einem benutzerdefiniertem Bild versehen. Es muss also eine URL eines Bildes hinterlegt werden, das dann als Listen-Bullet dargestellt wird. |
 
 Wird der Stopp-Punkt direkt vor einer Liste geschrieben, so geht SuperWiki automatisch davon aus, dass jeder Auflistungspunkt einzeln ins Bild springen soll. Hier müssen Sie also nur einen Stopp-Punkt definieren und nicht für jeden Auflistungspunkt einen.
